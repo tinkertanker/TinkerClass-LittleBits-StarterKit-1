@@ -27,8 +27,7 @@ How to build?
 
 https://github.com/user-attachments/assets/5c0c904b-644e-4cb8-9694-5005c287481d
 
-2) Spinning
-
+2) Spinning Bob
 
 https://github.com/user-attachments/assets/83b3a6c3-22c9-474c-ae2d-a236b8c5b2cb
 
